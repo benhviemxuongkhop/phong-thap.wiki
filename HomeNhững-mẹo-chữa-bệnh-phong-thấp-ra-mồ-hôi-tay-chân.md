@@ -1,6 +1,6 @@
 Bệnh phong thấp ra mồ hôi tay chân dường như đang là nỗi phiền toái của những người mắc phải căn bệnh này. Nó không gây nguy hiểm đến tính mạng nhưng lại là rảo cản rất lớn trong việc giao tiếp, giảm hiệu quả công việc và chất lượng cuộc ## sống. Bài viết dưới đây chia sẻ một số cách giúp bạn chữa bệnh phong thấp ra mồ hôi tay chân.
 ## 1. Giải thích bệnh phong thấp ra mồ hôi tay chân
-[bệnh phong tháp](https://benhviemxuongkhop.com/benh-phong-thap-n3012.html) đổ mồ hôi tay chân là hiện tượng các dây thần kinh ở bàn chân và bàn tay bị tắc nghẽn làm dương khí ở đây thoát ra ngoài gây ra căn bệnh này. 
+[bệnh phong thấp](https://benhviemxuongkhop.com/benh-phong-thap-n3012.html) đổ mồ hôi tay chân là hiện tượng các dây thần kinh ở bàn chân và bàn tay bị tắc nghẽn làm dương khí ở đây thoát ra ngoài gây ra căn bệnh này. 
 Bệnh này sẽ không làm ảnh hưởng nhiều đến tính mạng và sức khỏe của bạn nhưng nó vô cùng bất tiện trong công việc cũng như giao tiếp. Ngoài ra, nếu để lâu không chữa trị, đây chính là mầm móng của những căn bệnh tiềm ẩn nặng hơn. Do đó, người bệnh nên tìm đến các cơ sở y tế để được bác sĩ chẩn đoán và cho lời khuyên phù hợp. 
 
 Bị phong thấp ra mồ hôi tay chân phải làm sao?
@@ -18,7 +18,7 @@ Chữa bệnh phong thấp ra mồ hôi bằng trà xanh
 Theo các nghiên cứu trong trà xanh có chứa hoạt chất tên gọi là tannin rất tốt cho những người mắc bệnh phong thấp, nhất là ra mồ hôi tay chân. Với hoạt chất này sẽ giúp lỗ chân lông được se khít. Hơn thế nữa, người bệnh có thể dễ dàng tìm được nguyên liệu và thực hiện bài thuốc trị bệnh phong thấp ra mồ hôi tay chân này một cách đơn giản. 
 Cách thực hiện 
 + Đầu tiên, bạn chỉ cần dùng một túi lọc có chứa trà, vo trong lòng bàn tay khoảng vài phút hoặc dùng để rửa tay rồi để khô, sau một thời gian bạn sẽ thấy tình trạng ra mồ hôi tay chân được cải thiện. 
-Một cách khác là người bệnh đun nước trà để ngâm hoặc uống, thậm chí dùng để tắm hàng ngày cũng rất tốt.  
+Một cách khác là người bệnh đun nước trà để ngâm hoặc uống, thậm chí dùng để tắm hàng ngày cũng rất tốt.Vậy [bệnh phong tê thấp có lây không](https://medium.com/@benhviemxuongkhop/gia%CC%89i-%C4%91a%CC%81p-th%C4%83%CC%81c-m%C4%83%CC%81c-b%C3%AA%CC%A3nh-phong-th%C3%A2%CC%81p-co%CC%81-l%C3%A2y-kh%C3%B4ng-15a989617512)?  
 
 Trà xanh có công dụng tốt đối với tình trạng ra mồ hôi tay chân
 Chữa bệnh phong thấp ra mồ hôi tay chân bằng muối
@@ -42,5 +42,5 @@ Ngoài ra, bệnh nhân còn có thể sử dụng nước cốt chanh h
 Người bệnh thực hiện đều đặn mỗi ngày sẽ cảm nhận được bệnh tình thuyên giảm. 
 
 Các loại thảo dược quý trong chữa bệnh phong thấp ra mồ hôi tay chân
-Trên đây là những chia sẻ về cách chữa bệnh phong thấp ra mồ hôi tay chân dễ thực hiện. Bạn chỉ cần kiên nhẫn và thực hiện đều đặn chắc chắn bệnh tình sẽ nhanh chóng suy giảm như mong ước. Vậy [bệnh phong tê thấp có lây không](https://medium.com/@benhviemxuongkhop/gia%CC%89i-%C4%91a%CC%81p-th%C4%83%CC%81c-m%C4%83%CC%81c-b%C3%AA%CC%A3nh-phong-th%C3%A2%CC%81p-co%CC%81-l%C3%A2y-kh%C3%B4ng-15a989617512)?
+Trên đây là những chia sẻ về cách chữa bệnh phong thấp ra mồ hôi tay chân dễ thực hiện. Bạn chỉ cần kiên nhẫn và thực hiện đều đặn chắc chắn bệnh tình sẽ nhanh chóng suy giảm như mong ước. 
 Đọc thêm nguyên nhân bệnh phong thấp: [https://www.linkedin.com/pulse/t%C3%ACm-hi%E1%BB%83u-nguy%C3%AAn-nh%C3%A2n-bi-phong-th%C3%A2p-m%C3%A0-nhi%E1%BB%81u-ng%C6%B0%E1%BB%9Di-g%E1%BA%B7p-tr%E1%BB%8B-b%E1%BB%87nh/?published=t](https://www.linkedin.com/pulse/t%C3%ACm-hi%E1%BB%83u-nguy%C3%AAn-nh%C3%A2n-bi-phong-th%C3%A2p-m%C3%A0-nhi%E1%BB%81u-ng%C6%B0%E1%BB%9Di-g%E1%BA%B7p-tr%E1%BB%8B-b%E1%BB%87nh/?published=t)
